@@ -12,7 +12,7 @@ PyPDF2
 diskcache
 aiohttp
 aiofiles
-markdown==3.5.1
+markdown==3.8.1
 redis==5.1.1
 pyjwt
 azure-ai-formrecognizer
